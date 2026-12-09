@@ -1,5 +1,5 @@
 for i in range(1,11):
-    print("Multiplication table of",i)
+    print("MULTIPLICATION TABLE OF",i)
     for j in range(1,11):
         print(i,"X",j,"=",i*j)
 start=int(input('Enter the starting range :'))
